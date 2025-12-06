@@ -7,8 +7,9 @@
 </head>
 <body>
 
-    <h1>Laboratorio 19</h1>
+    <h1>Laboratorio 19 – PokéAPI</h1>
 
+    <!-- BOTONES DE EJERCICIOS -->
     <button onclick="ej1()">Ejercicio 1</button>
     <button onclick="ej2()">Ejercicio 2</button>
     <button onclick="ej3()">Ejercicio 3</button>
@@ -20,9 +21,14 @@
     <button onclick="ej9()">Ejercicio 9</button>
     <button onclick="ej10()">Ejercicio 10</button>
     <button onclick="ej11()">Ejercicio 11</button>
-    <input type="number" id="pokemonId" placeholder="Ingresa ID de Pokémon">
-    <button onclick="ej7()">Buscar Pokémon</button>
+    <button onclick="ej12()">Ejercicio 12</button>
 
+    <input type="text" id="pokemonId" placeholder="Ingresa nombre o ID">
+
+    <div>
+        <button id="btnAnterior" style="display:none;" onclick="anterior12()">Anterior</button>
+        <button id="btnSiguiente" style="display:none;" onclick="siguiente12()">Siguiente</button>
+    </div>
 
     <div id="resultado"></div>
 
@@ -37,6 +43,7 @@
     <script src="ejercicio9.js"></script>
     <script src="ejercicio10.js"></script>
     <script src="ejercicio11.js"></script>
+    <script src="ejercicio12.js"></script>
 
 </body>
 </html>
